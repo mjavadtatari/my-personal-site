@@ -1,6 +1,6 @@
 # Javad's Portfolio
 
-One static website, multiple visual faces. Two faces are included: Neon and Renaissance (Florence). The next-face button cycles through the registered faces and wraps around. A direct URL ending in `#neon` or `#renaissance` opens the corresponding face. The same three contact links are used everywhere.
+One static website, multiple visual faces. Three faces are included: Neon, Renaissance (Florence), and Bernabéu (Madrid). The next-face button cycles through the registered faces and wraps around. A direct URL ending in `#neon`, `#renaissance`, or `#bernabeu` opens the corresponding face. The same three contact links are used everywhere.
 
 ## Configure once
 
@@ -37,4 +37,4 @@ For a local preview, run `python -m http.server 8000` in this folder and open `h
 - `shell.css`: shared styles and next-face button
 - `faces/`: individual face templates, styles and assets
 
-Estedad is loaded from online font sources; a system font is used if those are unavailable. The Renaissance artwork is included locally. For screens of unusually small height, the layout prioritizes the no-scroll design.
+Estedad is loaded from online font sources; a system font is used if those are unavailable. The Renaissance and Bernabéu artwork is included locally. Bernabéu is an original AI-generated stadium illustration, not a photograph or live match feed. For screens of unusually small height, the layout prioritizes the no-scroll design.
