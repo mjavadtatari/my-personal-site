@@ -1,39 +1,40 @@
-# Persian Engineer Portfolio
+# Javad's Portfolio
 
-صفحه شخصی تک‌صفحه‌ای، راست‌چین، واکنش‌گرا و بدون وابستگی به فریم‌ورک جاوااسکریپت.
+One static website, multiple visual faces. Two faces are included: Neon and Renaissance (Florence). The next-face button cycles through the registered faces and wraps around. A direct URL ending in `#neon` or `#renaissance` opens the corresponding face. The same three contact links are used everywhere.
 
-## اجرای سریع
+## Configure once
 
-فایل `index.html` را باز کنید. برای تست تحت وب:
+Edit `config.json` and change only the three values under `contacts`:
 
-```sh
-python -m http.server 8000
+```json
+"contacts": {
+  "telegram": "https://t.me/your_username",
+  "email": "your.email@example.com",
+  "github": "https://github.com/your_username"
+}
 ```
 
-سپس `http://localhost:8000` را باز کنید.
+The email value can also be a `mailto:` link. Use full HTTPS URLs for Telegram and GitHub. These values are public on a static website. `defaultFace` selects the design shown on a visit without a hash.
 
-## شخصی‌سازی
+## Deploy to GitHub Pages
 
-- نام، ایمیل و آیدی تلگرام: ابتدای `script.js`، در متغیر `profile`.
-- عنوان‌ها، معرفی، مهارت‌ها و کارت‌های پروژه: `index.html`.
-- جزئیات پنجره پروژه‌ها: آرایه `projects` در `script.js`.
-- رنگ‌ها و طراحی: متغیرهای CSS در ابتدای `style.css`.
-- تمام پروژه‌ها، آمار داشبورد و مهارت‌ها نمونه نمایشی/پیشنهادی هستند و باید با اطلاعات واقعی شما تطبیق داده شوند.
-- فونت Estedad از Google Fonts بارگیری می‌شود. در صورت قطع شبکه، فونت جایگزین استفاده می‌شود. می‌توانید از [مخزن اصلی فونت](https://github.com/aminabedi68/Estedad) نسخه مناسب را تهیه کنید و در هاست خود با @font-face تعریف کنید.
+Extract the ZIP contents into your repository root (including `.nojekyll`). Commit and push, then select Settings > Pages > Deploy from a branch > main > / (root). There is no npm installation or build step. Relative URLs support both personal sites and project sites in a repository subdirectory.
 
-## Tailwind CSS v4
+For a local preview, run `python -m http.server 8000` in this folder and open `http://localhost:8000`. Opening `index.html` directly via `file://` may not work because the browser restricts JSON and HTML fetch requests.
 
-نسخه ارائه‌شده بدون npm هم اجرا می‌شود. `tailwind.css` شامل fallback کوچک برای کلاس‌های استفاده‌شده است، نه خروجی کامپایل رسمی. برای تولید CSS واقعی Tailwind:
+## Add another face
 
-```sh
-npm install
-npm run build:css
-```
+1. Create `faces/my-new-face/view.html` and `faces/my-new-face/style.css` (copy an existing face as a starting point).
+2. Put artwork in that face's `assets/` folder and reference it from CSS using relative paths, e.g. `url('./assets/art.webp')`.
+3. Use a `<main class="scene">` wrapper. In the template, use anchors with `data-contact="telegram"`, `data-contact="email"`, and `data-contact="github"`. The app assigns the correct URLs automatically. Avoid adding hardcoded contact URLs.
+4. Append `{"id":"my-new-face","name":"My New Face","themeColor":"#102030"}` to the `faces` array in `config.json`. IDs must be unique and contain only lowercase letters, digits and hyphens. The app automatically updates the counter and cycling order. No JavaScript changes are needed.
 
-برای توسعه: `npm run watch:css`. پس از ساخت، `tailwind.css` جایگزین می‌شود. استایل اختصاصی در `style.css` باقی می‌ماند. نصب بسته‌ها در محیط تولید فایل به علت محدودیت شبکه انجام نشد.
+## Files
 
-## انتشار
+- `index.html`: shared shell and browser title (`Javad's Portfolio`)
+- `config.json`: contact links, default face and face registry
+- `app.js`: loader, link binding and next-face navigation
+- `shell.css`: shared styles and next-face button
+- `faces/`: individual face templates, styles and assets
 
-فایل‌های `index.html`، `style.css`، `tailwind.css` و `script.js` را در ریشه هاست استاتیک یا GitHub Pages قرار دهید. فرم ارسال پیام یا بک‌اند وجود ندارد؛ لینک ایمیل و تلگرام مستقیم هستند.
-
-3D: Canvas 2D با محاسبه و سایه‌پردازی هندسه سه‌بعدی، بدون کتابخانه خارجی. حرکت با تنظیم کاهش انیمیشن دستگاه متوقف می‌شود و هنگام خارج‌شدن از دید یا غیرفعال شدن تب، پردازش متوقف می‌شود.
+Estedad is loaded from online font sources; a system font is used if those are unavailable. The Renaissance artwork is included locally. For screens of unusually small height, the layout prioritizes the no-scroll design.
