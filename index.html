@@ -2,26 +2,55 @@
 <html lang="fa" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#070814">
-<meta name="description" content="مهندس کامپیوتر، توسعه‌دهنده فول‌استک و مهندس علم داده">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f3f6fa">
+<meta name="description" content="جواد | توسعه‌دهنده فول‌استک، علم داده و طراحی سیستم">
 <title>Javad's Portfolio</title>
+<link rel="icon" type="image/svg+xml" href="./favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Estedad:wght@100..900&display=swap" rel="stylesheet">
-<link rel="icon" type="image/svg+xml" href="./faces/renaissance/assets/favicon.svg">
-<link rel="stylesheet" href="./shell.css">
+<link rel="stylesheet" href="./style.css">
 <script src="./app.js" defer></script>
 </head>
 <body>
-<div id="face-root" aria-busy="true"></div>
-<button id="face-switch" type="button" hidden dir="ltr" aria-label="Next face">
-  <span class="switch-count" id="face-count"></span>
-  <span class="switch-text"><span id="face-name"></span><small>Next face</small></span>
-  <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg>
-</button>
-<p id="face-announcement" class="sr-only" role="status" aria-live="polite"></p>
-<div id="site-error" role="alert" hidden></div>
-<noscript><p style="color:white;text-align:center">برای نمایش پورتفولیو، جاوااسکریپت را فعال کنید.</p></noscript>
-</body>
-</html>
+<header class="header">
+ <div class="shell header-inner">
+  <div class="brand"><b>جواد.</b><span lang="en" dir="ltr">JAVAD / PORTFOLIO</span></div>
+  <span class="header-role">مهندسی کامپیوتر</span>
+  <a class="btn primary blueprint header-contact" data-contact="telegram" aria-disabled="true" target="_blank" rel="noopener noreferrer">ارتباط با من <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M18 18 6 6m0 9V6h9"/></svg><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i></a>
+ </div>
+</header>
+<main class="shell stage" id="main">
+ <div class="guide" aria-hidden="true"></div>
+ <div class="hero">
+  <section class="intro" aria-labelledby="hero-title">
+   <div class="eyebrow"><span class="dot" aria-hidden="true"></span> مهندس کامپیوتر</div>
+   <h1 id="hero-title">از ایده تا<br><span>راه‌حل مهندسی.</span></h1>
+   <p class="intro-text">توسعه‌دهنده فول‌استک و مهندس علم داده؛ علاقه‌مند به ساخت نرم‌افزار، تحلیل داده و طراحی سیستم‌های دقیق، ساده و قابل توسعه.</p>
+   <div class="contacts blueprint" aria-label="راه‌های ارتباطی">
+    <a class="btn primary" data-contact="telegram" aria-disabled="true" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m22 3-7 18-4-7-8-4L22 3ZM11 14 22 3"/></svg>تلگرام<svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 18 6 6m0 9V6h9"/></svg></a>
+    <a class="btn secondary" data-contact="email" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="m3 7 9 6 9-6"/></svg>ایمیل</a>
+    <a class="btn secondary" data-contact="github" aria-disabled="true" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4.3 1.3-4.3-2.3-6-2.8M15 22v-3.3a3 3 0 0 0-.8-2.3c2.7-.3 5.6-1.3 5.6-6a4.6 4.6 0 0 0-1.2-3.2 4.4 4.4 0 0 0-.1-3.2s-1-.3-3.3 1.2a12 12 0 0 0-6 0C7 3.7 6 4 6 4a4.4 4.4 0 0 0-.1 3.2 4.6 4.6 0 0 0-1.2 3.2c0 4.7 2.9 5.7 5.6 6a3 3 0 0 0-.8 2.3V22"/></svg>گیت‌هاب</a>
+    <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+   </div>
+   <div class="under-contact" dir="ltr" lang="en">WEB DEVELOPMENT <span>·</span> DATA <span>·</span> SYSTEMS</div>
+  </section>
+  <section class="expertise blueprint" aria-labelledby="expertise-title">
+   <div class="panel-heading"><h2 id="expertise-title" dir="ltr" lang="en">STACK / FOCUS</h2><svg class="technical-mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="15"/><ellipse cx="20" cy="20" rx="7" ry="15" transform="rotate(35 20 20)"/><ellipse cx="20" cy="20" rx="15" ry="7" transform="rotate(35 20 20)"/><path d="M0 20h40M20 0v40" stroke-dasharray="2 4"/></svg></div>
+   <div class="focus-row"><div><b lang="en" dir="ltr">Full-Stack Development</b><small>توسعه وب و نرم‌افزار</small></div><span class="focus-num">01</span></div>
+   <div class="focus-row"><div><b lang="en" dir="ltr">Data Science</b><small>تحلیل داده و یادگیری ماشین</small></div><span class="focus-num">02</span></div>
+   <div class="focus-row"><div><b lang="en" dir="ltr">System Design</b><small>معماری و طراحی سیستم</small></div><span class="focus-num">03</span></div>
+   <div class="panel-foot" dir="ltr" lang="en"><span>ENGINEERING / PORTFOLIO</span><span aria-hidden="true">↗</span></div>
+   <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+  </section>
+ </div>
+ <div class="discipline-strip" aria-label="زمینه‌های کاری">
+  <div><b lang="en">WEB</b><span>توسعه نرم‌افزار</span></div>
+  <div><b lang="en">DATA</b><span>علم داده</span></div>
+  <div><b lang="en">SYSTEMS</b><span>طراحی سیستم</span></div>
+ </div>
+</main>
+<footer class="footer"><div class="shell footer-inner"><span lang="en" dir="ltr">© <span id="year">2026</span> JAVAD</span><span>طراحی شده برای سادگی.</span><span class="footer-index" lang="en" dir="ltr">PORTFOLIO — 01</span></div></footer>
+<p class="sr-only" id="config-status" role="status"></p>
+</body></html>
