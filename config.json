@@ -3,18 +3,5 @@
     "telegram": "https://t.me/Jwdid",
     "email": "mailto:hello@mjavadtatari.ir",
     "github": "https://github.com/mjavadtatari"
-  },
-  "defaultFace": "neon",
-  "faces": [
-    {
-      "id": "neon",
-      "name": "Neon",
-      "themeColor": "#070814"
-    },
-    {
-      "id": "renaissance",
-      "name": "Renaissance",
-      "themeColor": "#2b2420"
-    }
-  ]
+  }
 }
